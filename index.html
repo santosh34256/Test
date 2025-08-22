@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)http://127.0.0.1:5500/exercise2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </head><body><a href="/eportfolio_files/style.css"></a>
+    
+    <link rel="stylesheet" href="style.css">
+
+
+       <header>
+        <div class="header">
+            
+        <h1>Welcome to My Full Stack Development Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/fullstack.html">Full Stack Development</a></li>
+                <li><a href="http://127.0.0.1:5500/html.html">HTML</a></li>
+                <li><a href="http://127.0.0.1:5500/css.html">CSS</a></li>
+                <li><a href="http://127.0.0.1:5500/bootstrap.html">Bootstrap</a></li>
+                <li><a href="http://127.0.0.1:5500/javascript.html">JavaScript</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2>About This Portfolio</h2>
+            <p>This portfolio demonstrates my understanding of full stack development concepts including HTML, CSS, Bootstrap, and JavaScript.</p>
+            <p>Click on the navigation links above to explore each section.</p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 My Portfolio</p>
+    </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
